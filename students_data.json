@@ -1,0 +1,30 @@
+{
+    "1085": {
+        "identity": [
+            "1085",
+            "3004",
+            "2008 04 30"
+        ],
+        "name": "TAJ PATHAN",
+        "department": "AIML",
+        "contact": {
+            "address": "KPG",
+            "email": "a1@nomail.com"
+        },
+        "subjects": [
+            "Python",
+            "IDS",
+            "Maths"
+        ],
+        "marks": [
+            95,
+            89,
+            88
+        ],
+        "attendance": [
+            100,
+            98,
+            99
+        ]
+    }
+}
